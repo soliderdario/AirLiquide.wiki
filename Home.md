@@ -25,4 +25,5 @@ Nesta pasta contém uma aplicação cliente construída em angular 10 onde permi
 * Caso queira alterar a configuração, acesse a pasta environments e altere a propriedade ApiUrl: 'https://localhost:44325/api/v1/' dos arquivos existentes.
 * Na linha de comando do diretório da aplicação será necessário restaurar o node_modules. Execute o comando: npm install
 * Para executar aplicação execute o comando: ng serve
-**`Lembrado que o ambiente do angular deverá estar configurado na sua maquina.`**
+
+**Lembrado que o ambiente do angular deverá estar configurado na sua maquina.**
