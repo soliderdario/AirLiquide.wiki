@@ -26,4 +26,4 @@ Nesta pasta contém uma aplicação cliente construída em angular 10 onde permi
 * Na linha de comando do diretório da aplicação será necessário restaurar o node_modules. Execute o comando: npm install
 * Para executar aplicação execute o comando: ng serve
 
-**Lembrado que o ambiente do angular deverá estar configurado na sua maquina.**
+**Lembrado que o ambiente do angular deverá estar configurado na sua máquina para que esses comandos citados acima funcionem.**
